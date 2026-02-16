@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="Logolarımız/vabien_logo.png">
+<link rel="apple-touch-icon" sizes="180x180" href="Logolarımız/vabien_logo.png">
+
+<!-- SEO (opsiyonel ama iyi) -->
+<meta name="description" content="VaBien Akademi - İspanyolca A1 kapsamlı test ve içerikler.">
+
+<!-- Open Graph (WhatsApp/Instagram/Facebook önizleme) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="A1 Kapsamlı Test | VaBien Akademi">
+<meta property="og:description" content="İspanyolca A1 testleri, konu anlatımı ve pratikler.">
+<meta property="og:url" content="https://SENIN-DOMAININ.com/">
+<meta property="og:image" content="https://SENIN-DOMAININ.com/assets/logo-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter/X kartı (çoğu yerde işe yarar) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A1 Kapsamlı Test | VaBien Akademi">
+<meta name="twitter:description" content="İspanyolca A1 testleri, konu anlatımı ve pratikler.">
+<meta name="twitter:image" content="https://SENIN-DOMAININ.com/assets/logo-og.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>A1 Kapsamlı Test | VaBien Akademi</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#0f0c29,#1a1a3e,#24243e);color:#e0e0e0;min-height:100vh;padding:10px}
+.container{max-width:720px;margin:0 auto;padding:10px}
+.header{text-align:center;padding:28px 15px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:20px;margin-bottom:20px;box-shadow:0 8px 32px rgba(102,126,234,0.3)}
+.header .brand{font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:8px}
+.header h1{font-size:21px;font-weight:800;color:#fff;line-height:1.3}
+.header .subtitle{font-size:12px;color:rgba(255,255,255,0.7);margin-top:8px;line-height:1.5}
+.info-bar{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:12px 18px;margin-bottom:16px;flex-wrap:wrap;gap:8px}
+.timer{font-size:18px;font-weight:700;color:#667eea}
+.timer.warning{color:#f39c12}
+.timer.danger{color:#e74c3c;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.progress-text{font-size:14px;font-weight:600;color:rgba(255,255,255,0.7)}
+.progress-bar-container{width:100%;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden;margin-bottom:16px}
+.progress-bar{height:100%;background:linear-gradient(90deg,#667eea,#764ba2);border-radius:3px;transition:width 0.4s ease;width:0%}
+.section-label{display:inline-block;padding:5px 14px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.sec-genero{background:rgba(236,72,153,0.15);color:#ec4899;border:1px solid rgba(236,72,153,0.3)}
+.sec-articulo{background:rgba(14,165,233,0.15);color:#0ea5e9;border:1px solid rgba(14,165,233,0.3)}
+.sec-motivos{background:rgba(245,158,11,0.15);color:#f59e0b;border:1px solid rgba(245,158,11,0.3)}
+.sec-verbos{background:rgba(34,197,94,0.15);color:#22c55e;border:1px solid rgba(34,197,94,0.3)}
+.sec-hacer{background:rgba(168,85,247,0.15);color:#a855f7;border:1px solid rgba(168,85,247,0.3)}
+.sec-querer{background:rgba(251,146,60,0.15);color:#fb923c;border:1px solid rgba(251,146,60,0.3)}
+.sec-cultura{background:rgba(20,184,166,0.15);color:#14b8a6;border:1px solid rgba(20,184,166,0.3)}
+.sec-okuma{background:rgba(239,68,68,0.15);color:#f87171;border:1px solid rgba(239,68,68,0.3)}
+.question-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:22px 18px;margin-bottom:16px;transition:all 0.3s ease}
+.question-card.correct-card{border-color:rgba(34,197,94,0.4);background:rgba(34,197,94,0.05)}
+.question-card.wrong-card{border-color:rgba(239,68,68,0.4);background:rgba(239,68,68,0.05)}
+.question-number{font-size:12px;font-weight:700;color:rgba(255,255,255,0.4);margin-bottom:8px}
+.question-text{font-size:16px;font-weight:600;color:#fff;margin-bottom:16px;line-height:1.5}
+.reading-box{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:14px;padding:18px;margin-bottom:20px;font-size:14px;line-height:1.9;color:rgba(255,255,255,0.85)}
+.reading-box .speaker{font-weight:700;color:#f87171}
+.reading-box .speaker-mark{font-weight:700;color:#60a5fa}
+.options-grid{display:flex;flex-direction:column;gap:10px}
+.option-btn{display:flex;align-items:center;width:100%;padding:14px 16px;background:rgba(255,255,255,0.06);border:2px solid rgba(255,255,255,0.1);border-radius:14px;color:#e0e0e0;font-family:'Poppins',sans-serif;font-size:15px;font-weight:500;cursor:pointer;transition:all 0.25s ease;text-align:left;-webkit-tap-highlight-color:transparent}
+.option-btn:hover:not(.disabled){background:rgba(102,126,234,0.15);border-color:rgba(102,126,234,0.4);transform:translateY(-1px)}
+.option-btn:active:not(.disabled){transform:scale(0.98)}
+.option-btn .letter{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,0.1);font-weight:700;font-size:13px;margin-right:12px;flex-shrink:0}
+.option-btn.correct{background:rgba(34,197,94,0.15);border-color:#22c55e;color:#22c55e}
+.option-btn.correct .letter{background:#22c55e;color:#fff}
+.option-btn.wrong{background:rgba(239,68,68,0.15);border-color:#ef4444;color:#ef4444}
+.option-btn.wrong .letter{background:#ef4444;color:#fff}
+.option-btn.disabled{cursor:default;opacity:0.6}
+.option-btn.correct.disabled,.option-btn.wrong.disabled{opacity:1}
+.explanation{margin-top:14px;padding:14px 16px;border-radius:12px;font-size:14px;line-height:1.6;display:none}
+.explanation.show{display:block}
+.explanation.correct-exp{background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.2);color:#86efac}
+.explanation.wrong-exp{background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);color:#fca5a5}
+.submit-section{text-align:center;margin:30px 0}
+.submit-btn{padding:16px 50px;font-family:'Poppins',sans-serif;font-size:17px;font-weight:700;color:#fff;background:linear-gradient(135deg,#667eea,#764ba2);border:none;border-radius:16px;cursor:pointer;transition:all 0.3s ease;box-shadow:0 6px 24px rgba(102,126,234,0.4)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(102,126,234,0.5)}
+.submit-btn:active{transform:scale(0.97)}
+.submit-btn:disabled{opacity:0.5;cursor:not-allowed;transform:none}
+.results-panel{display:none;background:linear-gradient(135deg,rgba(102,126,234,0.1),rgba(118,75,162,0.1));border:1px solid rgba(102,126,234,0.2);border-radius:22px;padding:30px 22px;margin:20px 0;text-align:center}
+.results-panel.show{display:block}
+.results-title{font-size:24px;font-weight:800;color:#fff;margin-bottom:20px}
+.score-circle{width:140px;height:140px;border-radius:50%;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800;color:#fff;position:relative}
+.score-circle::before{content:'';position:absolute;inset:0;border-radius:50%;padding:4px;background:conic-gradient(var(--score-color) var(--score-deg),rgba(255,255,255,0.1) 0);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+.stat-box{background:rgba(255,255,255,0.05);border-radius:14px;padding:16px}
+.stat-box .stat-num{font-size:28px;font-weight:800}
+.stat-box .stat-label{font-size:12px;color:rgba(255,255,255,0.5);margin-top:4px}
+.correct-stat{color:#22c55e}
+.wrong-stat{color:#ef4444}
+.section-scores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.section-score-item{background:rgba(255,255,255,0.05);border-radius:12px;padding:12px;text-align:center}
+.section-score-item .ss-title{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;color:rgba(255,255,255,0.6)}
+.section-score-item .ss-value{font-size:20px;font-weight:800;color:#fff}
+.section-score-item .ss-detail{font-size:11px;color:rgba(255,255,255,0.4);margin-top:2px}
+.restart-btn{margin-top:20px;padding:14px 40px;font-family:'Poppins',sans-serif;font-size:15px;font-weight:700;color:#fff;background:rgba(255,255,255,0.1);border:2px solid rgba(255,255,255,0.2);border-radius:14px;cursor:pointer;transition:all 0.3s ease}
+.restart-btn:hover{background:rgba(255,255,255,0.15)}
+.footer{text-align:center;padding:20px;font-size:12px;color:rgba(255,255,255,0.3)}
+.footer span{color:#667eea;font-weight:600}
+.divider{text-align:center;padding:18px 0;margin:10px 0}
+.divider-text{display:inline-block;padding:8px 24px;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:30px;font-size:13px;font-weight:700;color:#f87171;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:480px){.header h1{font-size:17px}.question-text{font-size:15px}.option-btn{font-size:14px;padding:12px 14px}.results-title{font-size:20px}.score-circle{width:120px;height:120px;font-size:30px}}
+</style>
+</head>
+<body>
+    <body><center>
+        <img src="Logolarımız/vabien_logo.png" alt=""
+        width="300" height="250">
+    </body>
+<div class="container">
+<div class="header">
+<div class="brand"> Türkiye'nin Online Dil Akademisi</div>
+<h1>A1_Unite2 İçin Bölüm Sonu Testi </h1>
+<div class="subtitle">Género · Artículos · Motivos · Verbos (-AR/-ER/-IR) · Hacer · Querer<br>Cultura · Actividades · Okuduğunu Anlama</div>
+</div>
+<div class="info-bar">
+<div class="timer" id="timer">⏱ 60:00</div>
+<div class="progress-text" id="progressText">0 / 60</div>
+</div>
+<div class="progress-bar-container"><div class="progress-bar" id="progressBar"></div></div>
+<div id="questionsContainer"></div>
+<div class="submit-section"><button class="submit-btn" id="submitBtn" onclick="submitTest()">Testi Bitir ✓</button></div>
+<div class="results-panel" id="resultsPanel">
+<div class="results-title">📊 Test Sonuçları</div>
+<div class="score-circle" id="scoreCircle">0%</div>
+<div class="stats-grid">
+<div class="stat-box"><div class="stat-num correct-stat" id="correctCount">0</div><div class="stat-label">Doğru</div></div>
+<div class="stat-box"><div class="stat-num wrong-stat" id="wrongCount">0</div><div class="stat-label">Yanlış</div></div>
+</div>
+<div class="section-scores" id="sectionScores"></div>
+<button class="restart-btn" onclick="location.reload()">🔄 Tekrar Dene</button>
+</div>
+<div class="footer">© 2026 <span>VaBien Akademi</span> · Tüm hakları saklıdır.</div>
+</div>
+<script>
+var TOTAL=60;
+var questions=[{"section": "Género", "sectionClass": "sec-genero", "q": "Hangisi eril (masculino) bir isimdir?", "options": ["la playa", "la serie", "el idioma", "la moto"], "correct": 2, "explanation": "'El idioma' erildir. -a ile biten bazı isimler istisna olarak erildir: el idioma, el pijama, el sofá, el clima, el sistema."}, {"section": "Género", "sectionClass": "sec-genero", "q": "'La mano' kelimesi hakkında hangisi doğrudur?", "options": ["Erildir çünkü -o ile biter", "Dişildir, istisna bir kelimedir", "-o ile biten tüm kelimeler erildir", "Çoğul bir isimdir"], "correct": 1, "explanation": "'La mano' (el) -o ile bitmesine rağmen dişil (femenino) bir isimdir. Bu bir istisnadır."}, {"section": "Género", "sectionClass": "sec-genero", "q": "Hangisi dişil (femenino) bir isimdir?", "options": ["el clima", "el sistema", "el pijama", "la serie"], "correct": 3, "explanation": "'La serie' dişildir. -e ile biten isimler hem eril hem dişil olabilir."}, {"section": "Género", "sectionClass": "sec-genero", "q": "'-o' ile biten isimler genellikle hangi cinsiyettedir?", "options": ["Eril (masculino)", "Dişil (femenino)", "Nötr", "Her ikisi de olabilir"], "correct": 0, "explanation": "Genel kural: -o ile biten isimler erildir. Ancak istisnalar vardır: la mano, la moto, la foto."}, {"section": "Género", "sectionClass": "sec-genero", "q": "'El cine' ve 'la gente' hakkında hangisi doğrudur?", "options": ["İkisi de erildir", "İkisi de dişildir", "-e ile biten isimler her iki cinsiyet de olabilir", "İkisi de çoğuldur"], "correct": 2, "explanation": "-e ile biten isimler hem eril hem dişil olabilir. 'El cine' eril, 'la gente' dişildir."}, {"section": "Género", "sectionClass": "sec-genero", "q": "Hangisi '-a' ile bitmesine rağmen eril bir isimdir?", "options": ["la playa", "el sofá", "la serie", "la mano"], "correct": 1, "explanation": "'El sofá' -a ile bitmesine rağmen erildir. Diğer istisnalar: el idioma, el pijama, el clima, el sistema."}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'___ mensajes son importantes.' boşluğa ne gelir?", "options": ["El", "La", "Un", "Los"], "correct": 3, "explanation": "'Mensajes' çoğul eril isimdir. Belirli artikel: Los mensajes."}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Quiero comprar ___ playa bonita.' boşluğa ne gelir?", "options": ["un", "el", "una", "los"], "correct": 2, "explanation": "'Playa' dişil tekil isimdir. Belirsiz artikel: una."}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Hay ___ cursos interesantes.' boşluğa ne gelir?", "options": ["unos", "las", "los", "unas"], "correct": 0, "explanation": "'Cursos' çoğul eril isimdir. Belirsiz artikel: unos. 'Bazı ilginç kurslar var.'"}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Me gusta ___ música.' boşluğa ne gelir?", "options": ["un", "la", "una", "los"], "correct": 1, "explanation": "'Música' dişil tekil isimdir ve genel anlamda kullanılıyor. Belirli artikel: la."}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'___ playas de España son bonitas.' boşluğa ne gelir?", "options": ["Las", "Unas", "La", "Los"], "correct": 0, "explanation": "'Playas' çoğul dişil isimdir. Belirli artikel: Las. 'İspanya'nın plajları güzeldir.'"}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Tengo ___ curso de teatro.' boşluğa ne gelir?", "options": ["la", "el", "una", "un"], "correct": 3, "explanation": "'Curso' eril tekil isimdir. Belirsiz artikel: un. 'Bir tiyatro kursum var.'"}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Compro ___ series nuevas.' boşluğa ne gelir?", "options": ["los", "las", "unas", "unos"], "correct": 2, "explanation": "'Series' çoğul dişil isimdir. Belirsiz artikel: unas."}, {"section": "Artículos", "sectionClass": "sec-articulo", "q": "'Tengo ___ mensaje nuevo.' boşluğa ne gelir?", "options": ["una", "el", "la", "un"], "correct": 3, "explanation": "'Mensaje' eril tekil isimdir. Belirsiz artikel: un. 'Yeni bir mesajım var.'"}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "'¿Por qué estudias español?' sorusuna hangisi mevcut sebep olarak doğru cevap olabilir?", "options": ["Para viajar.", "Por mi trabajo.", "Para mi trabajo.", "Por viajar."], "correct": 1, "explanation": "Mevcut sebep belirtirken 'Por + isim' kullanılır. 'Por mi trabajo' = İşim yüzünden."}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "'Estudio español ___ viajar por Latinoamérica.' boşluğa ne gelir?", "options": ["porque", "por", "para", "pero"], "correct": 2, "explanation": "Gelecek plan/amaç belirtirken 'Para + fiil (mastar)' kullanılır."}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "'Estudio español ___ trabajo con españoles.' boşluğa ne gelir?", "options": ["porque", "para", "por", "pero"], "correct": 0, "explanation": "'Porque + çekimli fiil' mevcut sebebi açıklar. 'Porque trabajo con españoles.' = Çünkü İspanyollarla çalışıyorum."}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "'___ quiero trabajar con españoles.' boşluğa ne gelir?", "options": ["Para", "Por", "Para que", "Porque"], "correct": 3, "explanation": "'Porque + çekimli fiil' sebebi açıklar. 'Porque quiero trabajar con españoles.'"}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "Gelecekteki bir amacı ifade ederken hangi yapı kullanılır?", "options": ["Por + isim", "Porque + çekimli fiil", "Para + mastar fiil", "Por + mastar fiil"], "correct": 2, "explanation": "Gelecekteki amaç/plan: 'Para + infinitivo'. Örnek: 'Para viajar por Latinoamérica.'"}, {"section": "Motivos (Por/Para)", "sectionClass": "sec-motivos", "q": "'¿Por qué estudias español? – ___ quiero vivir en México.' boşluğa ne gelir?", "options": ["Porque", "Para", "Por", "Pero"], "correct": 0, "explanation": "'Porque + çekimli fiil' sebebi açıklar. 'Porque quiero vivir en México.' = Çünkü Meksika'da yaşamak istiyorum."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Comprender' fiilinin 'nosotros' çekimi hangisidir?", "options": ["comprenden", "comprendemos", "comprendéis", "comprendo"], "correct": 1, "explanation": "-ER fiilleri nosotros çekimi: kök + -emos. Comprender → comprendemos."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Tú escrib___ un mensaje.' boşluğa ne gelir?", "options": ["-o", "-imos", "-es", "-en"], "correct": 2, "explanation": "-IR fiilleri tú çekimi: kök + -es. Escribir → escribes."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Ellos habl___ tres idiomas.' boşluğa ne gelir?", "options": ["-amos", "-a", "-áis", "-an"], "correct": 3, "explanation": "-AR fiilleri ellos çekimi: kök + -an. Hablar → hablan. 'Onlar üç dil konuşurlar.'"}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Vosotros comprend___ bien.' boşluğa ne gelir?", "options": ["-emos", "-éis", "-en", "-es"], "correct": 1, "explanation": "-ER fiilleri vosotros çekimi: kök + -éis. Comprender → comprendéis."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Él comprend___ todo.' boşluğa ne gelir?", "options": ["-o", "-es", "-emos", "-e"], "correct": 3, "explanation": "-ER fiilleri él/ella/usted çekimi: kök + -e. Comprender → comprende. 'O her şeyi anlar.'"}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Yo escrib___ un diario.' boşluğa ne gelir?", "options": ["-o", "-es", "-e", "-imos"], "correct": 0, "explanation": "-IR fiilleri yo çekimi: kök + -o. Escribir → escribo. 'Ben bir günlük yazarım.'"}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Nosotros escrib___ un libro.' boşluğa ne gelir?", "options": ["-en", "-ís", "-imos", "-es"], "correct": 2, "explanation": "-IR fiilleri nosotros çekimi: kök + -imos. Escribir → escribimos."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'Vosotros habl___ muy bien.' boşluğa ne gelir?", "options": ["-amos", "-an", "-as", "-áis"], "correct": 3, "explanation": "-AR fiilleri vosotros çekimi: kök + -áis. Hablar → habláis."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'-ER' fiillerinin 'él/ella/usted' çekim eki hangisidir?", "options": ["-e", "-es", "-a", "-en"], "correct": 0, "explanation": "-ER fiilleri él/ella/usted çekimi: kök + -e."}, {"section": "Verbos Regulares", "sectionClass": "sec-verbos", "q": "'-IR' fiillerinin 'vosotros' çekim eki hangisidir?", "options": ["-áis", "-ís", "-emos", "-en"], "correct": 1, "explanation": "-IR fiilleri vosotros çekimi: kök + -ís. Escribir → escribís."}, {"section": "Verbo Hacer", "sectionClass": "sec-hacer", "q": "'Yo ___ ejercicios de gramática.' boşluğa ne gelir?", "options": ["haces", "hace", "hago", "hacemos"], "correct": 2, "explanation": "HACER fiili yo çekimi: hago. Düzensiz bir fiildir."}, {"section": "Verbo Hacer", "sectionClass": "sec-hacer", "q": "'Ellos ___ un curso de teatro.' boşluğa ne gelir?", "options": ["hacen", "hago", "hacéis", "hace"], "correct": 0, "explanation": "HACER fiili ellos çekimi: hacen. 'Onlar bir tiyatro kursu yaparlar.'"}, {"section": "Verbo Hacer", "sectionClass": "sec-hacer", "q": "'¿Qué ___ tú los fines de semana?' boşluğa ne gelir?", "options": ["hago", "haces", "hacemos", "hacen"], "correct": 1, "explanation": "HACER fiili tú çekimi: haces. 'Hafta sonları ne yaparsın?'"}, {"section": "Verbo Hacer", "sectionClass": "sec-hacer", "q": "HACER fiilinin 'nosotros' çekimi hangisidir?", "options": ["hacen", "hacemos", "hacéis", "hago"], "correct": 1, "explanation": "HACER: yo hago, tú haces, él hace, nosotros hacemos, vosotros hacéis, ellos hacen."}, {"section": "Verbo Hacer", "sectionClass": "sec-hacer", "q": "'Vosotros ___ un intercambio.' boşluğa ne gelir?", "options": ["hacen", "hacemos", "hacéis", "hago"], "correct": 2, "explanation": "HACER fiili vosotros çekimi: hacéis."}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "'Ella ___ aprender idiomas.' boşluğa ne gelir?", "options": ["quiere", "queremos", "quieren", "quieres"], "correct": 0, "explanation": "QUERER fiili él/ella/usted çekimi: quiere. 'O dil öğrenmek istiyor.'"}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "'Nosotros ___ vivir en España.' boşluğa ne gelir?", "options": ["quiero", "queréis", "queremos", "quieren"], "correct": 2, "explanation": "QUERER fiili nosotros çekimi: queremos. 'İspanya'da yaşamak istiyoruz.'"}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "'¿Qué queréis hacer este fin de semana?' ne anlama gelir?", "options": ["Bu hafta sonu ne yapacaksınız?", "Bu hafta sonu ne yapmak istiyorsunuz?", "Bu hafta sonu ne yaptınız?", "Bu hafta sonu nereye gideceksiniz?"], "correct": 1, "explanation": "'¿Qué queréis hacer?' = Ne yapmak istiyorsunuz? Querer + infinitivo = istemek + mastar fiil."}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "'Yo quiero ___ la guitarra.' boşluğa ne gelir?", "options": ["tocar", "toco", "tocas", "tocando"], "correct": 0, "explanation": "QUERER + infinitivo (mastar) yapısı kullanılır. 'Yo quiero tocar la guitarra.' = Gitar çalmak istiyorum."}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "'Ellos ___ aprender a bailar.' boşluğa ne gelir?", "options": ["quiere", "queremos", "quieres", "quieren"], "correct": 3, "explanation": "QUERER fiili ellos çekimi: quieren. 'Onlar dans etmeyi öğrenmek istiyorlar.'"}, {"section": "Querer + Infinitivo", "sectionClass": "sec-querer", "q": "QUERER fiilinin 'tú' çekimi hangisidir?", "options": ["quiero", "quiere", "queremos", "quieres"], "correct": 3, "explanation": "QUERER: yo quiero, tú quieres, él quiere, nosotros queremos, vosotros queréis, ellos quieren."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Ir a un museo' ne anlama gelir?", "options": ["Müzeye gitmek", "Müzede çalışmak", "Müze gezmek", "Müzeden çıkmak"], "correct": 0, "explanation": "'Ir a' = -e gitmek. 'Ir a un museo' = bir müzeye gitmek."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Escuchar música' ne anlama gelir?", "options": ["Müzik yapmak", "Müzik dinlemek", "Müzik çalmak", "Müzik yazmak"], "correct": 1, "explanation": "'Escuchar' = dinlemek. 'Escuchar música' = müzik dinlemek."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Salir de noche' ne anlama gelir?", "options": ["Gece çalışmak", "Gece yemek yapmak", "Gece uyumak", "Geceleri dışarı çıkmak"], "correct": 3, "explanation": "'Salir de noche' = geceleri dışarı çıkmak."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Leer una revista' ne anlama gelir?", "options": ["Bir dergi okumak", "Bir gazete okumak", "Bir kitap okumak", "Bir günlük yazmak"], "correct": 0, "explanation": "'Leer' = okumak, 'una revista' = bir dergi."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Jugar al fútbol' ifadesindeki 'al' ne anlama gelir?", "options": ["futbol için", "a + el = al (birleşim)", "futbol ile", "futboldan"], "correct": 1, "explanation": "'a + el' birleşerek 'al' olur. 'Jugar a + el fútbol = Jugar al fútbol' = futbol oynamak."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Visitar lugares históricos' ne anlama gelir?", "options": ["Tarihi yerleri görmek", "Tarihi yerleri ziyaret etmek", "Tarihi yerleri çizmek", "Tarihi yerleri okumak"], "correct": 1, "explanation": "'Visitar' = ziyaret etmek, 'lugares históricos' = tarihi yerler."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Hacer fotos' ne anlama gelir?", "options": ["Film izlemek", "Fotoğraf silmek", "Fotoğraf göndermek", "Fotoğraf çekmek"], "correct": 3, "explanation": "'Hacer fotos' = fotoğraf çekmek."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "'Practicar la pronunciación' ne anlama gelir?", "options": ["Grameri öğrenmek", "Kelime ezberlemek", "Telaffuzu pratik etmek", "Dinleme yapmak"], "correct": 2, "explanation": "'Practicar' = pratik etmek, 'la pronunciación' = telaffuz."}, {"section": "Cultura y Actividades", "sectionClass": "sec-cultura", "q": "İspanyolcada dil adları hakkında hangisi doğrudur?", "options": ["Dil adları dişildir", "Dil adları büyük harfle yazılır", "Dil adlarının önünde artikel kullanılmaz", "Dil adı genellikle erkek milliyet sıfatıyla aynıdır"], "correct": 3, "explanation": "İspanyolcada dil adı genellikle o dilin erkek milliyet sıfatıyla aynıdır. Ör: francés, español, italiano."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Laura neden bir partner arıyor?", "options": ["İspanyolca pratik yapmak için", "İngilizce pratik yapmak için", "Bir arkadaş bulmak için", "Bir iş bulmak için"], "correct": 1, "explanation": "Laura: 'Busco a alguien para practicar inglés.' = İngilizce pratik yapmak için birini arıyorum."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mark hangi milliyettendir?", "options": ["İspanyol", "İngiliz", "İrlandalı", "Amerikalı"], "correct": 2, "explanation": "Mark: 'Yo soy irlandés.' = Ben İrlandalıyım."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mark hangi şehirde yaşıyor?", "options": ["Madrid", "Dublin", "Barselona", "Lizbon"], "correct": 0, "explanation": "Mark: 'Sí, vivo en Madrid.' = Evet, Madrid'de yaşıyorum."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mark ne okuyor?", "options": ["Tıp", "Hukuk", "Mühendislik", "Mimarlık"], "correct": 3, "explanation": "Mark: 'Estudio Arquitectura en la Universidad Politécnica.'"}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Laura ile Mark'ın ortak noktası nedir?", "options": ["Aynı üniversitedeler", "İkisi de Madrid'de yaşıyor", "İkisi de öğrenci", "İkisi de İrlandalı"], "correct": 1, "explanation": "Laura: '¡Qué bien! Los dos vivimos en Madrid.'"}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mark İspanyolcayı ne kadar anlıyor?", "options": ["Neredeyse her şeyi anlıyor", "Hiç anlamıyor", "Sadece biraz anlıyor", "Mükemmel anlıyor"], "correct": 0, "explanation": "Mark: 'Sí, comprendo casi todo.' = Evet, neredeyse her şeyi anlıyorum."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Mark neden daha iyi konuşamadığını düşünüyor?", "options": ["İspanyol arkadaşı yok", "Çalışmak zorunda", "İngiliz bir kızla yaşıyor ve hep İngilizce konuşuyorlar", "İspanyolca kursa gitmiyor"], "correct": 2, "explanation": "Mark: 'Vivo con una chica inglesa y siempre hablamos inglés...'"}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Laura nerede çalışıyor?", "options": ["Üniversitede", "Restoranda", "Okulda", "Otelde"], "correct": 3, "explanation": "Laura: 'Trabajo en un hotel.' = Bir otelde çalışıyorum."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Laura neden İngilizcesini geliştirmek istiyor?", "options": ["İşi yüzünden", "Seyahat etmek için", "Sınav için", "Arkadaşları için"], "correct": 0, "explanation": "Laura: 'Yo quiero mejorar mi inglés por mi trabajo.' = İşim yüzünden."}, {"section": "Okuduğunu Anlama", "sectionClass": "sec-okuma", "q": "Diyaloga göre hangisi doğrudur?", "options": ["Laura İngilizce konuşuyor", "Mark otelde çalışıyor", "Laura'nın oteline gelen turistlerin çoğu İspanyolca konuşmuyor", "Mark'ın otelinde İspanyollar çalışıyor"], "correct": 2, "explanation": "Laura: 'Muchos turistas no hablan español.' = Birçok turist İspanyolca konuşmuyor."}];
+var answered={};var timerInterval;var timeLeft=60*60;
+function renderQuestions(){
+var c=document.getElementById("questionsContainer");var L=["A","B","C","D"];
+for(var i=0;i<questions.length;i++){
+if(i===50){
+var dv=document.createElement("div");dv.className="divider";
+dv.innerHTML='<div class="divider-text">📖 Okuduğunu Anlama</div>';
+c.appendChild(dv);
+var rb=document.createElement("div");rb.className="reading-box";
+rb.innerHTML='<p><span class="speaker">Laura:</span> Hola, busco a alguien para practicar inglés.</p><p><span class="speaker-mark">Mark:</span> Hola, yo soy irlandés. Hablo inglés y estudio español.</p><p><span class="speaker">Laura:</span> ¿Vives en España? ¿En Madrid?</p><p><span class="speaker-mark">Mark:</span> Sí, vivo en Madrid. Estudio Arquitectura en la Universidad Politécnica.</p><p><span class="speaker">Laura:</span> ¡Qué bien! Los dos vivimos en Madrid. Comprendes bien el español, ¿no?</p><p><span class="speaker-mark">Mark:</span> Sí, comprendo casi todo, pero quiero hablar mejor. Vivo con una chica inglesa y siempre hablamos inglés...</p><p><span class="speaker">Laura:</span> Yo quiero mejorar mi inglés por mi trabajo. Trabajo en un hotel y muchos turistas no hablan español.</p>';
+c.appendChild(rb);
+}
+var q=questions[i];var card=document.createElement("div");card.className="question-card";card.id="card-"+i;var oh="";
+for(var j=0;j<q.options.length;j++){oh+='<button class="option-btn" id="opt-'+i+"-"+j+'" onclick="selectOption('+i+","+j+')"><span class="letter">'+L[j]+"</span><span>"+q.options[j]+"</span></button>";}
+card.innerHTML='<span class="section-label '+q.sectionClass+'">'+q.section+'</span><div class="question-number">Soru '+(i+1)+" / "+TOTAL+'</div><div class="question-text">'+q.q+'</div><div class="options-grid">'+oh+'</div><div class="explanation" id="exp-'+i+'"></div>';
+c.appendChild(card);
+}}
+function selectOption(qi,oi){
+if(answered[qi]!==undefined)return;answered[qi]=oi;var q=questions[qi];var ok=oi===q.correct;
+var card=document.getElementById("card-"+qi);var exp=document.getElementById("exp-"+qi);
+for(var j=0;j<q.options.length;j++){var btn=document.getElementById("opt-"+qi+"-"+j);btn.classList.add("disabled");if(j===q.correct)btn.classList.add("correct");if(j===oi&&!ok)btn.classList.add("wrong");}
+if(ok){card.classList.add("correct-card");exp.className="explanation correct-exp show";exp.innerHTML="✅ Doğru! "+q.explanation;}
+else{card.classList.add("wrong-card");exp.className="explanation wrong-exp show";exp.innerHTML="❌ Yanlış! "+q.explanation;}
+updateProgress();
+}
+function updateProgress(){var cnt=Object.keys(answered).length;document.getElementById("progressText").textContent=cnt+" / "+TOTAL;document.getElementById("progressBar").style.width=(cnt/TOTAL*100)+"%";}
+function startTimer(){timerInterval=setInterval(function(){timeLeft--;if(timeLeft<=0){clearInterval(timerInterval);submitTest();return;}var m=Math.floor(timeLeft/60),s=timeLeft%60;var el=document.getElementById("timer");el.textContent="⏱ "+(m<10?"0":"")+m+":"+(s<10?"0":"")+s;if(timeLeft<=120)el.className="timer danger";else if(timeLeft<=300)el.className="timer warning";},1000);}
+function submitTest(){
+clearInterval(timerInterval);document.getElementById("submitBtn").disabled=true;
+for(var i=0;i<questions.length;i++){if(answered[i]===undefined){answered[i]=-1;var card=document.getElementById("card-"+i);card.classList.add("wrong-card");for(var j=0;j<questions[i].options.length;j++){var btn=document.getElementById("opt-"+i+"-"+j);btn.classList.add("disabled");if(j===questions[i].correct)btn.classList.add("correct");}var exp=document.getElementById("exp-"+i);exp.className="explanation wrong-exp show";exp.innerHTML="⚠️ Cevaplanmadı! "+questions[i].explanation;}}
+var ct=0;var ss={};
+for(var i=0;i<questions.length;i++){var ok=answered[i]===questions[i].correct;if(ok)ct++;var sn=questions[i].section;if(!ss[sn])ss[sn]={correct:0,total:0};ss[sn].total++;if(ok)ss[sn].correct++;}
+var wt=TOTAL-ct;var pct=Math.round(ct/TOTAL*100);
+document.getElementById("correctCount").textContent=ct;document.getElementById("wrongCount").textContent=wt;
+var circle=document.getElementById("scoreCircle");circle.textContent="%"+pct;
+var sc=pct>=70?"#22c55e":pct>=50?"#f59e0b":"#ef4444";
+circle.style.setProperty("--score-color",sc);circle.style.setProperty("--score-deg",(pct/100*360)+"deg");
+var sh="";for(var name in ss){var d=ss[name];var sp=Math.round(d.correct/d.total*100);sh+='<div class="section-score-item"><div class="ss-title">'+name+'</div><div class="ss-value">%'+sp+'</div><div class="ss-detail">'+d.correct+"/"+d.total+" doğru</div></div>";}
+document.getElementById("sectionScores").innerHTML=sh;
+var panel=document.getElementById("resultsPanel");panel.classList.add("show");panel.scrollIntoView({behavior:"smooth"});
+}
+renderQuestions();startTimer();
+</script>
+</body>
+</html>
